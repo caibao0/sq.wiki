@@ -9,7 +9,12 @@ This is our agile project, our group is group(no.5)
 * Will
 
 ## Stakeholder register
-
+|  name   | title | role  | power | interest |
+|---------|-------|-------|-------|----------|
+|Will  |CEO    |Sponsor| H     |H   |
+| Deven  |Department Manager|
+|Benjamin|Vise CEO|AE|H|L|Responsible for the formulation and decision-making of major business policies and strategic objectives of the company|
+|Abigale| Accountant| | L| L|Responsible for the calculation of project resources and funds |
 
 
 ## Persona
