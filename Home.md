@@ -12,8 +12,11 @@ This is our agile project, our group is group(no.5)
 
 
 ## Persona
+[BOB](https://ufile.io/hyxl7fw4)
 
+[Ashley](https://ufile.io/j1q3xc1d)
 
+[Amanda](https://ufile.io/5rjbr8ye)
 
 ## Resource list
 
@@ -26,7 +29,7 @@ This is our agile project, our group is group(no.5)
 ## Meeting reports
 
 
-#Gant chart
+## Gant chart
 
 [Gant chart](https://easyupload.io/6som)
 
