@@ -22,12 +22,18 @@ This is our agile project, our group is group(no.5)
 
 |Deliverables|Resource name|Amount of resources|cost|
 |--|--|--|--|
-|  Task|Description   |
+|  Task| Description |
 |1.0 Planning|Team member meeting | 2 hours x 50$ |100$
+|Project development| Planning | 3 hours * 3$| 9$
+| Planned division of labor | Responsible for project allocation | 4 hours * 4$| 16$
 
 
 ## Meeting reports
+[lteration 1](https://ufile.io/wbt2u6yv)
 
+[Iteration 2](https://ufile.io/b6vse1mq)
+
+[Iteration 3](https://ufile.io/kxrz6kuo)
 
 ## Gant chart
 
