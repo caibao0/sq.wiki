@@ -3,10 +3,10 @@ Welcome to the group 5  wiki!
 
 ## Introduction
 This is our agile project, our group is group(no.5)
-* Benjamin
-* Abigale
-* Deven
-* Will
+* Benjamin (xiaopeng LI)
+* Abigale (qi Shi)
+* Deven (yuxuan Yan)
+* Will (weiyu Meng)
 
 ## Stakeholder register
 |  name   | title | role  | power | interest |
