@@ -47,6 +47,14 @@ This is our agile project, our group is group(no.5)
 
 [Gant chart2](https://ufile.io/4r4jg1pc)
 
+## UAT
+|When: 11/11/2021 09:00 AM|  |Who: Myname|Application: ParkMate||
+|------|-----|-----|------|-----|
+|Note: please make sure you fill all information related to your project below and convert/include link to Wiki Or readme.md (GitHub)
+|ID|Scenario Title|Scenario Title|Scenario|Remarks|------|-----|-----|------|-----|
+|1| Startup page |Failed|Program startup, when Parkmate app launched will quite fast back |The time and the banner looks a bit confusing as there are two times given|
+|2|Startup page notification|Pass|When the app is running, a notification will pop-up asking users for permission. |The notification is clearly shown on the mobile app, asking whether users can accept to share their location or not. |
+
 
 
 ## Risk register
