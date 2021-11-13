@@ -24,6 +24,8 @@ This is our agile project, our group is group(no.5)
 
 [Amanda](https://ufile.io/5rjbr8ye)
 
+[Will](https://ufile.io/bijcsky9)
+
 ## Resource list
 
 |Deliverables|Resource name|Amount of resources|cost|
