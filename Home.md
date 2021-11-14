@@ -30,10 +30,12 @@ This is our agile project, our group is group(no.5)
 |Deliverables|Resource name|Amount of resources|cost|
 |--|--|--|--|
 |  Task| Description |
-| Planning|Team member meeting | 2 hours x 50$ |100$
+| Planning|Team member meeting | 2 hours * 50$ |100$
 |Project development| Planning | 3 hours * 3$| 9$
 | Planned division of labor | Responsible for project allocation | 4 hours * 4$| 16$
-|write wiki page |code work 
+|write wiki page |code work | 5 hours * 5$|25$
+|check work |read planning and code|1 hours * 5$ |5$
+|Grantt chat| DONE| 1 hours * 0$|0$
 
 ## Meeting reports
 [lteration 1](https://ufile.io/wbt2u6yv)
