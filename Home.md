@@ -9,13 +9,12 @@ This is our agile project, our group is group(no.5)
 * Will (weiyu Meng)
 
 ## Stakeholder register
-|  name   | title | role  | power | interest |
-|---------|-------|-------|-------|----------|
-|Will  |CEO    |Sponsor| H     |H   |
-| Deven  |Department Manager|
-|Benjamin|Vise CEO|AE|H|L|Responsible for the formulation and decision-making of major business policies and strategic objectives of the company|
-|Abigale| Accountant| | L| L|Responsible for the calculation of project resources and funds |
-
+|  name   | title | role  | power | interest |requirements|communication|
+|---------|-------|-------|-------|----------|----------|----------|
+|Will  |CEO    |Sponsor| H     |H   |Responsible for managing the personnel relationship adjustment of the team to make the team more united|Wechat
+| Deven  |Department Manager||L|H|Responsible for the formulation and decision-making of major business policies and strategic objectives of the company| Wechat
+|Benjamin|Vise CEO|AE|H|L|Have strong ability to help CEO make decisions or improve decisions|Wechat
+|Abigale| Accountant|Developer | L| L|Responsible for the calculation of project resources and funds |Wechat|
 
 ## Persona
 [BOB](https://ufile.io/hyxl7fw4)
@@ -31,10 +30,10 @@ This is our agile project, our group is group(no.5)
 |Deliverables|Resource name|Amount of resources|cost|
 |--|--|--|--|
 |  Task| Description |
-|1.0 Planning|Team member meeting | 2 hours x 50$ |100$
+| Planning|Team member meeting | 2 hours x 50$ |100$
 |Project development| Planning | 3 hours * 3$| 9$
 | Planned division of labor | Responsible for project allocation | 4 hours * 4$| 16$
-
+|write wiki page |code work 
 
 ## Meeting reports
 [lteration 1](https://ufile.io/wbt2u6yv)
